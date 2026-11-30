@@ -1,3 +1,6 @@
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.sec h2,.rows li,.why>div,.steps li,.rimg,.stats-in div,details,.form').forEach(el=>{el.classList.add('rv');io.observe(el)});
 document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
 // 상담 요청 폼: Formspree로 전송
 const form=document.getElementById('form'),done=document.getElementById('done');
