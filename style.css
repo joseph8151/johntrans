@@ -93,6 +93,22 @@ summary{cursor:pointer;font-weight:800;font-size:18px}details p{margin:12px 0 0;
 footer{background:#222629;color:#c2c6ca;padding:36px 0;font-size:14px;font-weight:600}
 .foot{display:grid;gap:6px}.foot b{color:#fff;font-weight:900}
 
+/* photos */
+.hero-in{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero-img{margin:0;position:relative}
+.hero-img img{width:100%;height:auto;border-radius:28px;display:block;box-shadow:0 30px 70px rgba(0,0,0,.4);border:4px solid rgba(251,249,238,.15)}
+.hero-img figcaption{position:absolute;left:16px;bottom:16px;background:var(--pist);color:var(--char);font-weight:900;font-size:14px;padding:8px 14px;border-radius:999px}
+.rimg{width:100%;height:auto;border-radius:24px;display:block;box-shadow:var(--sh)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.mgr{background:var(--ivory)}
+.tick{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:10px}
+.tick li{position:relative;padding-left:32px;font-weight:700}
+.tick li::before{content:"✓";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:var(--pist);display:grid;place-items:center;font-size:13px;font-weight:900}
+.why-split{grid-template-columns:.9fr 1.1fr;align-items:start}
+.why-split .why{grid-template-columns:1fr;margin-top:0;gap:16px}
+.why-split .rimg{position:sticky;top:96px}
+.c-img{margin-bottom:24px;max-width:520px}
+
 /* mobile call bar */
 .float{display:none}
 @media(max-width:860px){
@@ -101,7 +117,8 @@ footer{background:#222629;color:#c2c6ca;padding:36px 0;font-size:14px;font-weigh
   .burger{display:block;width:44px;height:44px}
   .head-call{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--pist);font-size:20px;margin-left:auto;margin-right:8px}
   .stats-in{grid-template-columns:repeat(2,1fr)}
-  .grid,.why,.steps,.contact-in{grid-template-columns:1fr}
+  .grid,.why,.steps,.contact-in,.split,.why-split,.hero-in{grid-template-columns:1fr}
+  .split{gap:28px}.hero-in{gap:32px}.why-split .rimg{position:static}.hero-img{order:2}
   .hero{padding:68px 0 64px}.sec{padding:64px 0}
   .cta{flex-direction:column}
   .btn-lg{width:100%;text-align:center;min-height:54px}
