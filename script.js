@@ -16,3 +16,6 @@ form.addEventListener('submit',async e=>{
   }
   done.hidden=false;btn.disabled=false;btn.textContent='상담 요청하기';
 });
+
+const nav=document.querySelector('.nav');
+addEventListener('scroll',()=>nav.classList.toggle('slim',scrollY>40),{passive:true});
